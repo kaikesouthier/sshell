@@ -1,0 +1,16 @@
+<div id="menuDropdown" class="hidden fixed z-[95] min-w-[220px] bg-panel2 border border-edge2 rounded-lg shadow-2xl overflow-hidden py-1 fade-in text-[13px]"></div>
+
+<div id="tabMenu" class="hidden fixed z-[90] w-80 bg-panel2 border border-edge2 rounded-lg shadow-2xl overflow-hidden fade-in">
+    <div class="p-2 border-b border-edge">
+        <div class="relative">
+            <svg class="w-3.5 h-3.5 text-faint absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 18a7 7 0 100-14 7 7 0 000 14z"></path></svg>
+            <input id="tabMenuSearch" type="text" placeholder="Open a session…" aria-label="Search saved sessions" aria-controls="tabMenuList" autocomplete="off" spellcheck="false" class="w-full bg-panel border border-edge rounded-md pl-8 pr-2 py-1.5 text-xs text-txt placeholder-faint focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50" />
+        </div>
+    </div>
+    <div id="tabMenuList" role="listbox" aria-label="Saved sessions" class="max-h-80 overflow-y-auto p-1"></div>
+    <button id="tabMenuNew" class="w-full text-left px-3 py-2 border-t border-edge text-xs text-accent hover:bg-panel3 transition-colors flex items-center gap-2">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v14M5 12h14"></path></svg>New session…
+    </button>
+</div>
+
+<div id="ctxMenu" class="hidden fixed z-[175] min-w-[210px] max-w-[300px] bg-panel2 border border-edge2 rounded-lg shadow-2xl overflow-hidden py-1 fade-in text-[13px]"></div>

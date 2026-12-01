@@ -1,0 +1,21 @@
+<!-- Must stay BELOW #inputModal (185) and #msgModal (195): the boot-time vault
+     recovery prompts are dialogs, and at z-200 this opaque overlay hid them
+     completely — the backup could never be restored, and a blind Enter would
+     accept an unseen confirm. -->
+<div id="lockScreen" class="fixed inset-0 z-[180] bg-bg flex items-center justify-center p-4">
+    <div class="w-full max-w-sm text-center">
+        <img src="assets/logo.svg" alt="" draggable="false" class="w-16 h-16 mx-auto mb-5 select-none">
+        <h1 id="lockTitle" class="text-xl font-semibold text-txt">Unlock SSHell</h1>
+        <p id="lockMsg" class="text-xs text-muted mt-1.5 mb-5">Enter your master passphrase to decrypt your saved sessions.</p>
+        <div class="space-y-2.5 text-left">
+            <input id="lockPass" type="password" placeholder="Master passphrase" class="w-full bg-panel2 border border-edge rounded-md px-3 py-2.5 text-sm text-txt placeholder-faint focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50">
+            <input id="lockPass2" type="password" placeholder="Confirm passphrase" class="hidden w-full bg-panel2 border border-edge rounded-md px-3 py-2.5 text-sm text-txt placeholder-faint focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/50">
+            <div id="lockError" class="hidden text-xs text-bad bg-bad/10 border border-bad/30 rounded-md px-3 py-2"></div>
+            <button id="lockBtn" class="w-full bg-accent hover:bg-accent-hover text-on-accent hover:text-on-accent-hover text-sm font-semibold py-2.5 rounded-md transition-colors">Unlock</button>
+        </div>
+        <!-- The hint names the vault folder, so it keeps line breaks and wraps a long path. -->
+        <p id="lockHint" class="text-[10px] text-faint mt-4 leading-relaxed whitespace-pre-line break-words"></p>
+        <!-- Only while the vault folder is not the default one (lock.js showFolderSwitch). -->
+        <button id="lockDirBtn" class="hidden mt-2 text-[10px] text-faint hover:text-accent transition-colors">Use a vault in another folder…</button>
+    </div>
+</div>

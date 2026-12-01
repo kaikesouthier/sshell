@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+# Binary assets
+*.png binary
+*.ico binary
+*.exe binary
+*.AppImage binary
+*.deb binary

@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build output and installers
+dist/
+out/
+build/
+*.exe
+*.AppImage
+*.deb
+*.dmg
+*.blockmap
+
+# User data — the app writes these to the OS app-data folder at runtime,
+# but ignore them here in case a build ever runs in place.
+sessions.json
+sessions.json.bak
+config.json
+config.json.bak
+known_hosts.json
+known_hosts.json.bak
+*.corrupt-*
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Local env
+.env
+.env.local
+
+# Claude Code worktrees and session state
+.claude/
+
+# Kept on the developer's machine, not published: the test suites, the UI
+# harness and its screenshots, the CI workflow they need, and private notes.
+/test/
+/docs/ROADMAP.md

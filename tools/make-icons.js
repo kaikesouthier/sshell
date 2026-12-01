@@ -10,7 +10,7 @@ const { app, BrowserWindow } = require('electron');
 const fs = require('fs');
 const path = require('path');
 
-const ASSETS = path.join(__dirname, '..', 'assets');
+const ASSETS = path.join(__dirname, '..', 'app', 'assets');
 const SVG = path.join(ASSETS, 'logo.svg');
 const PNG_OUT = path.join(ASSETS, 'icon.png');
 const ICO_OUT = path.join(ASSETS, 'icon.ico');
