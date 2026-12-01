@@ -50,6 +50,7 @@
     "appId": "com.sshell.app",
     "productName": "SSHell",
     "artifactName": "${productName}-${version}-${arch}.${ext}",
+    "npmRebuild": false,
     "files": [
       "app/**/*",
       "!app/tailwind.config.js",
@@ -59,7 +60,9 @@
       "!**/config.json",
       "!**/config.json.bak",
       "!**/known_hosts.json",
-      "!**/known_hosts.json.bak"
+      "!**/known_hosts.json.bak",
+      "!**/node_modules/cpu-features/**",
+      "!**/node_modules/ssh2/lib/protocol/crypto/build/**"
     ],
     "extraFiles": [
       "THIRD_PARTY_NOTICES.md"
